@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STYLEDBY.KHUSHI | Photography & Custom Frames</title>
+<meta name="description" content="STYLEDBY.KHUSHI — luxury photography and customised photo frames.">
+<style>
+:root{--rose:#b7838f;--deep:#2d2025;--cream:#fbf6f2;--gold:#b69a70;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--deep);line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:20;background:rgba(251,246,242,.94);backdrop-filter:blur(10px);border-bottom:1px solid #eaded8}
+nav{max-width:1180px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:1.25rem;letter-spacing:3px;font-weight:bold}
+nav ul{display:flex;gap:25px;list-style:none;font-family:Arial,sans-serif;font-size:.88rem}
+nav a:hover{color:var(--rose)}
+.hero{min-height:82vh;display:grid;place-items:center;text-align:center;padding:70px 22px;position:relative;overflow:hidden;background:linear-gradient(135deg,#f5e8e8,#fffaf6 48%,#eee2dc)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.45}
+.hero:before{width:330px;height:330px;background:#e7c7cf;left:-100px;top:70px}
+.hero:after{width:420px;height:420px;background:#ead9c4;right:-150px;bottom:-160px}
+.hero-content{position:relative;z-index:1;max-width:800px}
+.kicker{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:5px;font-size:.76rem;color:var(--rose);margin-bottom:18px}
+h1{font-size:clamp(3rem,8vw,6.5rem);letter-spacing:4px;line-height:.98}
+.tagline{font-size:1.35rem;margin:22px 0 30px;font-style:italic}
+.btns{display:flex;gap:13px;justify-content:center;flex-wrap:wrap}
+.btn{padding:13px 23px;border-radius:30px;border:1px solid var(--rose);font-family:Arial,sans-serif;font-size:.9rem}
+.btn.primary{background:var(--rose);color:white}
+.btn.secondary{background:transparent}
+section{max-width:1180px;margin:auto;padding:85px 24px}
+.section-head{text-align:center;margin-bottom:42px}
+.section-head h2{font-size:2.5rem;margin-bottom:8px}
+.section-head p{font-family:Arial,sans-serif;color:#6f6266;max-width:650px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:white;border:1px solid #eaded8;padding:30px;border-radius:18px;box-shadow:0 8px 30px rgba(70,45,50,.05)}
+.card .icon{font-size:2rem;margin-bottom:12px}
+.card h3{font-size:1.4rem;margin-bottom:8px}
+.card p{font-family:Arial,sans-serif;font-size:.94rem;color:#665b5e}
+.frames{background:#f3e6e5;max-width:none}
+.frames-inner{max-width:1180px;margin:auto}
+.price{font-family:Arial,sans-serif;font-size:.9rem;color:var(--rose);font-weight:bold;margin-top:15px}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:220px;gap:14px}
+.gallery div{border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#d8b7bf,#f4e4dc);display:grid;place-items:center;color:white;font-size:1.1rem;text-align:center;padding:20px;position:relative}
+.gallery div:nth-child(1){grid-row:span 2;background:linear-gradient(145deg,#a97883,#e8cfd1)}
+.gallery div:nth-child(4){background:linear-gradient(145deg,#c9aa8b,#f0ddd2)}
+.gallery div:nth-child(5){background:linear-gradient(145deg,#80636b,#d6b8bd)}
+.gallery span{background:rgba(45,32,37,.42);padding:7px 13px;border-radius:20px}
+.steps{counter-reset:step}
+.step{position:relative;padding-left:62px;margin-bottom:25px}
+.step:before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--rose);color:white;display:grid;place-items:center;font-family:Arial,sans-serif}
+.form{max-width:720px;margin:auto;background:white;padding:35px;border-radius:20px;border:1px solid #eaded8}
+label{display:block;font-family:Arial,sans-serif;font-size:.85rem;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #ddcfca;border-radius:10px;background:#fffaf8;font:inherit}
+textarea{min-height:120px;resize:vertical}
+footer{background:#2d2025;color:#f8eeeb;text-align:center;padding:50px 20px}
+footer .logo{margin-bottom:10px}
+.social{display:flex;justify-content:center;gap:22px;margin:18px 0;font-family:Arial,sans-serif}
+.small{font:12px Arial,sans-serif;opacity:.7}
+@media(max-width:800px){nav ul{display:none}.grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:180px}.gallery div:nth-child(1){grid-row:span 1}.hero{min-height:75vh}section{padding:65px 18px}}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<div class="logo">STYLEDBY.KHUSHI</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#photography">Photography</a></li>
+<li><a href="#frames">Frames</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#prices">Prices</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="kicker">Photography • Custom Frames • Memories</div>
+<h1>STYLEDBY.KHUSHI</h1>
+<div class="tagline">Beautiful moments, beautifully framed.</div>
+<div class="btns">
+<a class="btn primary" href="#frames">Explore Custom Frames</a>
+<a class="btn secondary" href="#contact">Send an Enquiry</a>
+</div>
+</div>
+</section>
+
+<section id="photography">
+<div class="section-head"><h2>Photography</h2><p>Elegant photography created to preserve the moments you never want to forget.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">📸</div><h3>Portraits</h3><p>Elegant individual and personal portraits with a polished, timeless feel.</p></div>
+<div class="card"><div class="icon">💞</div><h3>Couples</h3><p>Romantic couple memories designed with soft, beautiful storytelling.</p></div>
+<div class="card"><div class="icon">✨</div><h3>Special Moments</h3><p>Birthdays, celebrations, family memories and meaningful occasions.</p></div>
+</div>
+</section>
+
+<section class="frames" id="frames">
+<div class="frames-inner">
+<div class="section-head"><h2>Custom Photo Frames</h2><p>Turn your favourite photograph into a personalised keepsake.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">🖼️</div><h3>Classic Frames</h3><p>Clean, elegant frames for portraits and everyday memories.</p><div class="price">From ₹299</div></div>
+<div class="card"><div class="icon">💗</div><h3>Couple Frames</h3><p>Personalised names, dates, quotes and romantic layouts.</p><div class="price">From ₹399</div></div>
+<div class="card"><div class="icon">🎁</div><h3>Gift Frames</h3><p>Birthday, anniversary, wedding and special-event designs.</p><div class="price">From ₹449</div></div>
+</div>
+</div>
+</section>
+
+<section id="prices">
+<div class="section-head"><h2>Customisation</h2><p>Choose the details and we create a frame around your memory.</p></div>
+<div class="grid">
+<div class="card"><h3>Choose a Size</h3><p>8×10 • 10×12 • 12×18 • 16×20 • Custom sizes</p></div>
+<div class="card"><h3>Choose a Style</h3><p>Minimal • Floral • Romantic • Luxury • Collage</p></div>
+<div class="card"><h3>Add Your Details</h3><p>Name • Date • Quote • Message • Multiple Photos</p></div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="section-head"><h2>Gallery</h2><p>Replace these placeholders with your own photography and frame photos.</p></div>
+<div class="gallery">
+<div><span>Portrait Collection</span></div>
+<div><span>Couple Frame</span></div>
+<div><span>Wedding Memory</span></div>
+<div><span>Gift Frame</span></div>
+<div><span>Luxury Frame</span></div>
+</div>
+</section>
+
+<section>
+<div class="section-head"><h2>How It Works</h2><p>Simple, personal and made for you.</p></div>
+<div class="steps">
+<div class="step"><h3>Send your photo & idea</h3><p>Tell us the frame size, style and personal details you want.</p></div>
+<div class="step"><h3>We create your design</h3><p>Your photograph is arranged into a customised design.</p></div>
+<div class="step"><h3>Approve & order</h3><p>Review your design and confirm your final order.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="section-head"><h2>Custom Order Enquiry</h2><p>Use this form as your starting point. Add your real WhatsApp number and social links before publishing.</p></div>
+<form class="form" onsubmit="sendEnquiry(event)">
+<label>Your Name</label><input id="name" required placeholder="Enter your name">
+<label>What do you need?</label>
+<select id="service"><option>Custom Photo Frame</option><option>Photography Enquiry</option><option>Gift Frame</option><option>Other</option></select>
+<label>Your Requirements</label><textarea id="message" required placeholder="Size, number of photos, theme, text, etc."></textarea>
+<button class="btn primary" style="margin-top:18px;cursor:pointer" type="submit">Send Enquiry</button>
+<p id="status" style="margin-top:14px;font-family:Arial,sans-serif;font-size:.85rem"></p>
+</form>
+</section>
+</main>
+
+<footer>
+<div class="logo">STYLEDBY.KHUSHI</div>
+<p>Photography & Customised Photo Frames</p>
+<div class="social"><a href="#">Instagram</a><a href="#">WhatsApp</a></div>
+<p class="small">© 2026 STYLEDBY.KHUSHI. All rights reserved.</p>
+</footer>
+
+<script>
+function sendEnquiry(e){
+ e.preventDefault();
+ const name=document.getElementById('name').value.trim();
+ const service=document.getElementById('service').value;
+ const msg=document.getElementById('message').value.trim();
+ const text=`Hello STYLEDBY.KHUSHI!%0A%0AName: ${encodeURIComponent(name)}%0AService: ${encodeURIComponent(service)}%0ARequirements: ${encodeURIComponent(msg)}`;
+ // Replace 919999999999 with your real WhatsApp number.
+ window.open(`https://wa.me/919999999999?text=${text}`,'_blank');
+ document.getElementById('status').textContent='Opening WhatsApp… Replace the demo number in the code with your real number.';
+}
+</script>
+</body>
+</html>
